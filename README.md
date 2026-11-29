@@ -67,7 +67,7 @@ This project is open-source and available under the MIT License.
 
 ## 👨‍💻 Author
 
-**Prince Kumar**
+**Sakshi Yadav**
 
 * GitHub: https://github.com/sakshiyadav2623
 
