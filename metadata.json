@@ -1,0 +1,6 @@
+{
+  "name": "Sahacarah Interior",
+  "description": "Sahacarah Interior (Sahacarah Global Pvt Ltd) — private client portal for end-to-end interior design, modular kitchens, turnkey interiors, and land-to-house construction across Kolkata, Howrah, and Hooghly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
