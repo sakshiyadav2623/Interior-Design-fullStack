@@ -12,32 +12,32 @@ Explore the main pages of the website below.
 
 The homepage introduces the interior design brand, highlights its design approach, and guides visitors to explore projects and services.
 
-![Interior Design Home Page](screenshots/home.png)
+![Interior Design Home Page](Home.png)
 
-### 2. Projects / Gallery
+### 2. Gallery
 
 A visual showcase of interior design projects, creative spaces, and design inspiration.
 
-![Projects and Gallery](screenshots/projects-gallery.png)
+![Projects and Gallery](Gallery.png)
 
 ### 3. Services Page
 
 Discover the interior design services offered, including design consultation and interior solutions supported by the project.
 
-![Interior Design Services](screenshots/services.png)
+![Interior Design Services](Service.png)
 
 ### 4. Login / Signup Page
 
 The authentication interface for users to register for an account or sign in.
 
-![Login and Signup](screenshots/login-signup.png)
+![Login and Signup](Signup.png)
 
 
 ### 5. Contact Page
 
 A dedicated contact page where visitors can find contact information and submit inquiries using the available contact form.
 
-![Contact Page](screenshots/contact.png)
+![Contact Page](Contact.png)
 
 ---
 
