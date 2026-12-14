@@ -32,13 +32,8 @@ The authentication interface for users to register for an account or sign in.
 
 ![Login and Signup](screenshots/login-signup.png)
 
-### 5. User Dashboard
 
-The user dashboard provides a central place to access the account and any user-specific features implemented in the application.
-
-![User Dashboard](screenshots/dashboard.png)
-
-### 6. Contact Page
+### 5. Contact Page
 
 A dedicated contact page where visitors can find contact information and submit inquiries using the available contact form.
 
@@ -52,7 +47,6 @@ A dedicated contact page where visitors can find contact information and submit 
 - Modern interior design presentation.
 - Dedicated home, services, projects, and contact pages.
 - Login and signup interface.
-- User dashboard.
 - Navigation between the main website sections.
 - Organized presentation of interior design projects.
 - User-friendly interface and visual design.
@@ -80,7 +74,6 @@ Interior-Design-fullStack/
 │   ├── projects-gallery.png
 │   ├── services.png
 │   ├── login-signup.png
-│   ├── dashboard.png
 │   └── contact.png
 └── README.md
 ```
